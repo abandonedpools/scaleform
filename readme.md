@@ -37,7 +37,6 @@ If you get an error when launching, make sure MIGI and HLAE are updated to the l
 ## Credits
 
 - [offline](https://www.youtube.com/offlined)
-- [skam](https://www.youtube.com/@skam)
 - [jo (me)](https://www.youtube.com/shittyboyz)
 
 And thanks to ccqts and sloxy for also helping me with CSS/XML when I first started working on this project.
